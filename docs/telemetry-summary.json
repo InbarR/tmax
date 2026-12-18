@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T18:37:52.500Z",
-  "dau": 92,
-  "wau": 150,
-  "mau": 251,
+  "generatedAt": "2026-12-18T22:37:37.464Z",
+  "dau": 95,
+  "wau": 151,
+  "mau": 250,
   "total": 432,
   "daily": [
     {
       "date": "2026-09-19",
-      "users": 62
+      "users": 50
     },
     {
       "date": "2026-09-20",
@@ -367,28 +367,28 @@
     },
     {
       "date": "2026-12-18",
-      "users": 92
+      "users": 95
     }
   ],
   "cumulative": [
     {
       "date": "2026-09-19",
-      "newUsers": 62,
-      "total": 62
+      "newUsers": 50,
+      "total": 50
     },
     {
       "date": "2026-09-20",
-      "newUsers": 14,
-      "total": 76
+      "newUsers": 24,
+      "total": 74
     },
     {
       "date": "2026-09-21",
-      "newUsers": 30,
-      "total": 106
+      "newUsers": 31,
+      "total": 105
     },
     {
       "date": "2026-09-22",
-      "newUsers": 36,
+      "newUsers": 37,
       "total": 142
     },
     {
@@ -763,70 +763,55 @@
     }
   ],
   "byOs": {
-    "win32": 158,
+    "win32": 157,
     "darwin": 89,
     "linux": 4
   },
   "byVersion": {
-    "1.12.2": 245,
+    "1.12.2": 244,
     "1.12.1": 5,
     "1.11.4": 3,
     "1.12.0": 1
   },
   "byTimezone": {
-    "Asia/Jerusalem": 193,
+    "Asia/Jerusalem": 192,
     "America/Los_Angeles": 21,
     "Asia/Shanghai": 8,
     "Europe/Berlin": 6,
     "Europe/Kiev": 3,
-    "America/New_York": 2,
-    "Europe/Stockholm": 2,
-    "Europe/Tallinn": 2,
-    "Europe/Paris": 2,
-    "Europe/Prague": 2,
-    "Europe/London": 2,
     "Asia/Bangkok": 2,
-    "America/Chicago": 1,
-    "America/Hermosillo": 1,
+    "Europe/Stockholm": 2,
+    "Europe/Prague": 2,
+    "Europe/Paris": 2,
+    "Europe/London": 2,
+    "America/New_York": 2,
+    "Europe/Tallinn": 2,
     "Europe/Dublin": 1,
-    "Europe/Vienna": 1,
-    "Australia/Perth": 1,
-    "Asia/Calcutta": 1,
+    "America/Hermosillo": 1,
     "Europe/Vilnius": 1,
     "Europe/Ljubljana": 1,
-    "Asia/Tehran": 1,
-    "Asia/Novosibirsk": 1,
-    "Europe/Budapest": 1,
-    "Europe/Moscow": 1,
+    "America/Chicago": 1,
+    "Australia/Perth": 1,
     "Europe/Skopje": 1,
-    "America/Santiago": 1,
+    "Asia/Tehran": 1,
+    "Asia/Calcutta": 1,
+    "Europe/Budapest": 1,
+    "Asia/Novosibirsk": 1,
+    "Europe/Moscow": 1,
+    "Europe/Vienna": 1,
     "Europe/Istanbul": 1,
+    "America/Santiago": 1,
     "Asia/Ulaanbaatar": 1
   },
   "cumulativeByTimezone": [
     {
       "date": "2026-09-19",
-      "tz": "Europe/Stockholm",
-      "newUsers": 2
-    },
-    {
-      "date": "2026-09-19",
       "tz": "Asia/Jerusalem",
-      "newUsers": 49
-    },
-    {
-      "date": "2026-09-19",
-      "tz": "America/Santiago",
-      "newUsers": 1
+      "newUsers": 38
     },
     {
       "date": "2026-09-19",
       "tz": "Europe/Kiev",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-09-19",
-      "tz": "Europe/Tallinn",
       "newUsers": 1
     },
     {
@@ -836,8 +821,28 @@
     },
     {
       "date": "2026-09-19",
+      "tz": "Europe/Stockholm",
+      "newUsers": 2
+    },
+    {
+      "date": "2026-09-19",
+      "tz": "America/Santiago",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-09-19",
       "tz": "Europe/Berlin",
       "newUsers": 1
+    },
+    {
+      "date": "2026-09-20",
+      "tz": "Europe/Tallinn",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-09-20",
+      "tz": "Asia/Jerusalem",
+      "newUsers": 22
     },
     {
       "date": "2026-09-20",
@@ -845,23 +850,13 @@
       "newUsers": 1
     },
     {
-      "date": "2026-09-20",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 13
-    },
-    {
       "date": "2026-09-21",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 20
-    },
-    {
-      "date": "2026-09-21",
-      "tz": "Europe/Tallinn",
+      "tz": "Europe/Moscow",
       "newUsers": 1
     },
     {
       "date": "2026-09-21",
-      "tz": "Europe/Berlin",
+      "tz": "Europe/Tallinn",
       "newUsers": 1
     },
     {
@@ -876,12 +871,22 @@
     },
     {
       "date": "2026-09-21",
+      "tz": "Europe/Berlin",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-09-21",
+      "tz": "Asia/Jerusalem",
+      "newUsers": 21
+    },
+    {
+      "date": "2026-09-21",
       "tz": "America/Los_Angeles",
       "newUsers": 5
     },
     {
-      "date": "2026-09-21",
-      "tz": "Europe/Moscow",
+      "date": "2026-09-22",
+      "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
@@ -891,8 +896,8 @@
     },
     {
       "date": "2026-09-22",
-      "tz": "Europe/Amsterdam",
-      "newUsers": 1
+      "tz": "Asia/Jerusalem",
+      "newUsers": 33
     },
     {
       "date": "2026-09-22",
@@ -901,17 +906,7 @@
     },
     {
       "date": "2026-09-22",
-      "tz": "America/Los_Angeles",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-09-22",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 32
-    },
-    {
-      "date": "2026-09-23",
-      "tz": "America/Los_Angeles",
+      "tz": "Europe/Amsterdam",
       "newUsers": 1
     },
     {
@@ -925,18 +920,13 @@
       "newUsers": 1
     },
     {
-      "date": "2026-09-24",
-      "tz": "Asia/Shanghai",
+      "date": "2026-09-23",
+      "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
       "date": "2026-09-24",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 6
-    },
-    {
-      "date": "2026-09-24",
-      "tz": "America/Los_Angeles",
+      "tz": "Asia/Shanghai",
       "newUsers": 1
     },
     {
@@ -945,13 +935,18 @@
       "newUsers": 1
     },
     {
-      "date": "2026-09-25",
+      "date": "2026-09-24",
       "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
+      "date": "2026-09-24",
+      "tz": "Asia/Jerusalem",
+      "newUsers": 6
+    },
+    {
       "date": "2026-09-25",
-      "tz": "Europe/Prague",
+      "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
@@ -965,14 +960,19 @@
       "newUsers": 1
     },
     {
+      "date": "2026-09-25",
+      "tz": "Europe/Prague",
+      "newUsers": 1
+    },
+    {
       "date": "2026-09-27",
       "tz": "Asia/Jerusalem",
       "newUsers": 4
     },
     {
       "date": "2026-09-29",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 2
+      "tz": "Africa/Tunis",
+      "newUsers": 1
     },
     {
       "date": "2026-09-29",
@@ -981,13 +981,13 @@
     },
     {
       "date": "2026-09-29",
-      "tz": "Africa/Tunis",
-      "newUsers": 1
+      "tz": "Asia/Jerusalem",
+      "newUsers": 2
     },
     {
       "date": "2026-09-30",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 1
+      "tz": "Europe/Zurich",
+      "newUsers": 2
     },
     {
       "date": "2026-09-30",
@@ -996,8 +996,8 @@
     },
     {
       "date": "2026-09-30",
-      "tz": "Europe/Zurich",
-      "newUsers": 2
+      "tz": "Asia/Jerusalem",
+      "newUsers": 1
     },
     {
       "date": "2026-10-01",
@@ -1036,13 +1036,18 @@
     },
     {
       "date": "2026-10-04",
+      "tz": "Asia/Jerusalem",
+      "newUsers": 4
+    },
+    {
+      "date": "2026-10-04",
       "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
-      "date": "2026-10-04",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 4
+      "date": "2026-10-05",
+      "tz": "America/Los_Angeles",
+      "newUsers": 1
     },
     {
       "date": "2026-10-05",
@@ -1050,9 +1055,9 @@
       "newUsers": 11
     },
     {
-      "date": "2026-10-05",
-      "tz": "America/Los_Angeles",
-      "newUsers": 1
+      "date": "2026-10-06",
+      "tz": "Asia/Jerusalem",
+      "newUsers": 10
     },
     {
       "date": "2026-10-06",
@@ -1063,11 +1068,6 @@
       "date": "2026-10-06",
       "tz": "Europe/Warsaw",
       "newUsers": 1
-    },
-    {
-      "date": "2026-10-06",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 10
     },
     {
       "date": "2026-10-07",
@@ -1091,13 +1091,13 @@
     },
     {
       "date": "2026-10-10",
-      "tz": "America/Los_Angeles",
-      "newUsers": 1
+      "tz": "Asia/Jerusalem",
+      "newUsers": 2
     },
     {
       "date": "2026-10-10",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 2
+      "tz": "America/Los_Angeles",
+      "newUsers": 1
     },
     {
       "date": "2026-10-11",
@@ -1106,13 +1106,23 @@
     },
     {
       "date": "2026-10-12",
+      "tz": "America/Los_Angeles",
+      "newUsers": 2
+    },
+    {
+      "date": "2026-10-12",
       "tz": "Asia/Jerusalem",
       "newUsers": 4
     },
     {
-      "date": "2026-10-12",
+      "date": "2026-10-13",
+      "tz": "Asia/Jerusalem",
+      "newUsers": 6
+    },
+    {
+      "date": "2026-10-13",
       "tz": "America/Los_Angeles",
-      "newUsers": 2
+      "newUsers": 1
     },
     {
       "date": "2026-10-13",
@@ -1125,24 +1135,14 @@
       "newUsers": 1
     },
     {
-      "date": "2026-10-13",
-      "tz": "America/Los_Angeles",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-10-13",
+      "date": "2026-10-14",
       "tz": "Asia/Jerusalem",
-      "newUsers": 6
+      "newUsers": 3
     },
     {
       "date": "2026-10-14",
       "tz": "Europe/London",
       "newUsers": 1
-    },
-    {
-      "date": "2026-10-14",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 3
     },
     {
       "date": "2026-10-15",
@@ -1161,7 +1161,7 @@
     },
     {
       "date": "2026-10-16",
-      "tz": "America/Sao_Paulo",
+      "tz": "Europe/Berlin",
       "newUsers": 1
     },
     {
@@ -1171,7 +1171,7 @@
     },
     {
       "date": "2026-10-16",
-      "tz": "Europe/Berlin",
+      "tz": "America/Sao_Paulo",
       "newUsers": 1
     },
     {
@@ -1191,17 +1191,17 @@
     },
     {
       "date": "2026-10-20",
-      "tz": "America/Los_Angeles",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-10-20",
       "tz": "Asia/Jerusalem",
       "newUsers": 3
     },
     {
       "date": "2026-10-20",
       "tz": "America/Grand_Turk",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-10-20",
+      "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
@@ -1216,8 +1216,8 @@
     },
     {
       "date": "2026-10-22",
-      "tz": "Europe/Dublin",
-      "newUsers": 1
+      "tz": "America/Los_Angeles",
+      "newUsers": 2
     },
     {
       "date": "2026-10-22",
@@ -1226,8 +1226,8 @@
     },
     {
       "date": "2026-10-22",
-      "tz": "America/Los_Angeles",
-      "newUsers": 2
+      "tz": "Europe/Dublin",
+      "newUsers": 1
     },
     {
       "date": "2026-10-23",
@@ -1236,13 +1236,13 @@
     },
     {
       "date": "2026-10-24",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 2
+      "tz": "Europe/Madrid",
+      "newUsers": 1
     },
     {
       "date": "2026-10-24",
-      "tz": "Europe/Madrid",
-      "newUsers": 1
+      "tz": "Asia/Jerusalem",
+      "newUsers": 2
     },
     {
       "date": "2026-10-25",
@@ -1261,17 +1261,22 @@
     },
     {
       "date": "2026-10-28",
-      "tz": "Asia/Shanghai",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-10-28",
       "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
       "date": "2026-10-28",
       "tz": "Asia/Jerusalem",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-10-28",
+      "tz": "Asia/Shanghai",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-10-29",
+      "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
@@ -1280,22 +1285,7 @@
       "newUsers": 4
     },
     {
-      "date": "2026-10-29",
-      "tz": "America/Los_Angeles",
-      "newUsers": 1
-    },
-    {
       "date": "2026-10-30",
-      "tz": "Asia/Shanghai",
-      "newUsers": 2
-    },
-    {
-      "date": "2026-10-31",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-10-31",
       "tz": "Asia/Shanghai",
       "newUsers": 2
     },
@@ -1305,13 +1295,23 @@
       "newUsers": 1
     },
     {
-      "date": "2026-11-01",
+      "date": "2026-10-31",
       "tz": "Asia/Jerusalem",
       "newUsers": 1
     },
     {
+      "date": "2026-10-31",
+      "tz": "Asia/Shanghai",
+      "newUsers": 2
+    },
+    {
       "date": "2026-11-01",
       "tz": "Asia/Taipei",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-11-01",
+      "tz": "Asia/Jerusalem",
       "newUsers": 1
     },
     {
@@ -1331,11 +1331,6 @@
     },
     {
       "date": "2026-11-03",
-      "tz": "Etc/GMT-8",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-11-03",
       "tz": "Europe/Vienna",
       "newUsers": 1
     },
@@ -1350,8 +1345,8 @@
       "newUsers": 2
     },
     {
-      "date": "2026-11-04",
-      "tz": "Asia/Jerusalem",
+      "date": "2026-11-03",
+      "tz": "Etc/GMT-8",
       "newUsers": 1
     },
     {
@@ -1361,12 +1356,17 @@
     },
     {
       "date": "2026-11-04",
-      "tz": "Etc/GMT+3",
+      "tz": "Asia/Jerusalem",
       "newUsers": 1
     },
     {
       "date": "2026-11-04",
       "tz": "Asia/Calcutta",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-11-04",
+      "tz": "Etc/GMT+3",
       "newUsers": 1
     },
     {
@@ -1381,13 +1381,13 @@
     },
     {
       "date": "2026-11-06",
-      "tz": "America/Los_Angeles",
-      "newUsers": 2
+      "tz": "Asia/Jerusalem",
+      "newUsers": 1
     },
     {
       "date": "2026-11-06",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 1
+      "tz": "America/Los_Angeles",
+      "newUsers": 2
     },
     {
       "date": "2026-11-07",
@@ -1396,11 +1396,21 @@
     },
     {
       "date": "2026-11-08",
-      "tz": "Asia/Shanghai",
+      "tz": "Asia/Jerusalem",
       "newUsers": 2
     },
     {
       "date": "2026-11-08",
+      "tz": "Asia/Shanghai",
+      "newUsers": 2
+    },
+    {
+      "date": "2026-11-09",
+      "tz": "Asia/Shanghai",
+      "newUsers": 2
+    },
+    {
+      "date": "2026-11-09",
       "tz": "Asia/Jerusalem",
       "newUsers": 2
     },
@@ -1408,16 +1418,6 @@
       "date": "2026-11-09",
       "tz": "Europe/Paris",
       "newUsers": 1
-    },
-    {
-      "date": "2026-11-09",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 2
-    },
-    {
-      "date": "2026-11-09",
-      "tz": "Asia/Shanghai",
-      "newUsers": 2
     },
     {
       "date": "2026-11-10",
@@ -1446,17 +1446,12 @@
     },
     {
       "date": "2026-11-15",
-      "tz": "America/Mexico_City",
+      "tz": "Asia/Jerusalem",
       "newUsers": 1
     },
     {
       "date": "2026-11-15",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-11-16",
-      "tz": "Asia/Shanghai",
+      "tz": "America/Mexico_City",
       "newUsers": 1
     },
     {
@@ -1465,7 +1460,7 @@
       "newUsers": 4
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-11-16",
       "tz": "Asia/Shanghai",
       "newUsers": 1
     },
@@ -1475,8 +1470,8 @@
       "newUsers": 4
     },
     {
-      "date": "2026-11-18",
-      "tz": "Asia/Jerusalem",
+      "date": "2026-11-17",
+      "tz": "Asia/Shanghai",
       "newUsers": 1
     },
     {
@@ -1485,9 +1480,9 @@
       "newUsers": 1
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-11-18",
       "tz": "Asia/Jerusalem",
-      "newUsers": 2
+      "newUsers": 1
     },
     {
       "date": "2026-11-19",
@@ -1495,9 +1490,9 @@
       "newUsers": 1
     },
     {
-      "date": "2026-11-20",
-      "tz": "Europe/Kiev",
-      "newUsers": 1
+      "date": "2026-11-19",
+      "tz": "Asia/Jerusalem",
+      "newUsers": 2
     },
     {
       "date": "2026-11-20",
@@ -1507,6 +1502,11 @@
     {
       "date": "2026-11-20",
       "tz": "America/New_York",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-11-20",
+      "tz": "Europe/Kiev",
       "newUsers": 1
     },
     {
@@ -1536,6 +1536,11 @@
     },
     {
       "date": "2026-11-25",
+      "tz": "Asia/Tehran",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-11-25",
       "tz": "Europe/Ljubljana",
       "newUsers": 1
     },
@@ -1545,18 +1550,13 @@
       "newUsers": 3
     },
     {
-      "date": "2026-11-25",
-      "tz": "Asia/Tehran",
+      "date": "2026-11-26",
+      "tz": "America/Hermosillo",
       "newUsers": 1
     },
     {
       "date": "2026-11-26",
       "tz": "Asia/Ulaanbaatar",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-11-26",
-      "tz": "America/Hermosillo",
       "newUsers": 1
     },
     {
@@ -1581,17 +1581,17 @@
     },
     {
       "date": "2026-11-30",
-      "tz": "Asia/Shanghai",
-      "newUsers": 1
-    },
-    {
-      "date": "2026-11-30",
       "tz": "Asia/Novosibirsk",
       "newUsers": 1
     },
     {
       "date": "2026-11-30",
       "tz": "America/Santiago",
+      "newUsers": 1
+    },
+    {
+      "date": "2026-11-30",
+      "tz": "Asia/Shanghai",
       "newUsers": 1
     },
     {
@@ -1606,12 +1606,12 @@
     },
     {
       "date": "2026-12-02",
-      "tz": "America/Los_Angeles",
+      "tz": "Asia/Shanghai",
       "newUsers": 1
     },
     {
       "date": "2026-12-02",
-      "tz": "Asia/Shanghai",
+      "tz": "America/Los_Angeles",
       "newUsers": 1
     },
     {
@@ -1636,13 +1636,13 @@
     },
     {
       "date": "2026-12-08",
-      "tz": "Europe/Skopje",
-      "newUsers": 1
+      "tz": "Asia/Jerusalem",
+      "newUsers": 6
     },
     {
       "date": "2026-12-08",
-      "tz": "Asia/Jerusalem",
-      "newUsers": 6
+      "tz": "Europe/Skopje",
+      "newUsers": 1
     },
     {
       "date": "2026-12-09",
