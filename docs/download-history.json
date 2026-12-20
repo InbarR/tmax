@@ -171845,10 +171845,10 @@
       }
     },
     {
-      "t": "2026-12-20T02:52:40.996Z",
+      "t": "2026-12-20T11:23:55.322Z",
       "releases": {
         "v1.12.2": {
-          "RELEASES": 14269,
+          "RELEASES": 14283,
           "RELEASES-arm64": 6,
           "RELEASES-x64": 7,
           "tmax-1.12.2-1.x86_64.rpm": 22,
@@ -171857,10 +171857,10 @@
           "tmax-1.12.2-arm64.dmg": 426,
           "tmax-1.12.2-full.nupkg": 238,
           "tmax-1.12.2-x64-full.nupkg": 5,
-          "tmax-1.12.2-x64-Setup.exe": 282,
+          "tmax-1.12.2-x64-Setup.exe": 283,
           "tmax-1.12.2-x64.dmg": 22,
           "tmax-1.12.2.Setup.exe": 5,
-          "tmax-darwin-arm64-portable.zip": 49053,
+          "tmax-darwin-arm64-portable.zip": 49099,
           "tmax-darwin-x64-portable.zip": 5,
           "tmax-linux-x64-portable.zip": 42,
           "tmax-win32-arm64-portable.zip": 5,
